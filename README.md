@@ -87,4 +87,4 @@ Síntesis propia y parafraseada; no contiene transcripciones. Contenido educativ
 
 ## Author
 
-Daniel de Souza Paixão — [LinkedIn](https://www.linkedin.com/in/daniel-paixao-b5988230)
+Daniel — [LinkedIn](https://www.linkedin.com/in/daniel-paixao-b5988230)
